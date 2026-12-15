@@ -8,7 +8,7 @@ The official showcase and directory for community-built projects, forks, and add
 
 Five apps to start the collection. Each one is a single `.hzapp` file that runs on both **HorizonOS 1.4** (32-bit) and **ParadiseOS** (64-bit).
 
-> **What's ParadiseOS?** It's the HorizonOS desktop running on a 64-bit Linux kernel instead of HorizonOS's own. It isn't released yet, but every app here already carries a 64-bit version, so they'll work on it from day one.
+> **What's ParadiseOS?** It's basically HorizonOS + Arch Linux. It isn't released yet, but every app here already carries a 64-bit version, so they'll work on it from day one.
 
 | App | What it does |
 | --- | --- |
